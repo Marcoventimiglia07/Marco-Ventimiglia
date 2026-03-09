@@ -1,0 +1,162 @@
+.airbnb-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid #ebebeb;
+  font-family: sans-serif;
+}
+
+/* Barra di Ricerca Centrale */
+.search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 40px;
+  padding: 8px 15px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  font-weight: bold;
+  padding: 0 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.search-bar .grey-text {
+  color: #717171;
+  font-weight: normal;
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background-color: #ddd;
+}
+
+.search-icon {
+  background-color: #ff385c;
+  color: white;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-menu a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #ddd;
+  padding: 5px 12px;
+  border-radius: 30px;
+}
+.slider-wrapper{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;                  
+  gap: 20px;                         
+  overflow-x: auto;                 
+  scroll-behavior: smooth;         
+  padding: 20px;
+}
+
+.container::-webkit-scrollbar {
+  height: 8px;                       
+}
+
+.container::-webkit-scrollbar-thumb {
+  background: #888;                   
+  border-radius: 4px;
+}
+
+.box {
+  min-width: 400px;                  
+  height: 250px;                      
+  background-color: #ff5a5f;
+  border-radius: 10px;
+  flex-shrink: 0;                     
+  scroll-snap-align: start;           
+}
+.airbnb-nav {
+  position: fixed;      /* resta fissa in alto */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+@media (max-width: 1024px) {
+  .airbnb-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 15px;
+  }
+
+  .container {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .box {
+    min-width: 150px;
+    height: 120px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .airbnb-nav {
+    padding: 10px;
+  }
+
+  .search-bar button {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+
+  .container {
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .box {
+    min-width: 120px;
+    height: 100px;
+  }
+}

@@ -1,0 +1,58 @@
+.container{
+   width: 400px; 
+    height: 600px;
+   background-color: beige; 
+   position: relative;
+   border: solid black;
+}
+.box{
+
+width: 350px;
+height: 425px;
+background-color: blue;
+position: absolute;
+top: 20px;
+left: 25px;
+}
+.sneakers{
+    width: 350px;
+    height: 425px;
+}
+.info {
+  margin-top: 450px;
+  margin-left: 25px;
+}
+.cuore{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: white;
+    border: none;
+    padding: 5px 8px;
+    
+   
+}
+.badges{
+    padding: 3px 6px;
+    font-size: 11px;
+    
+}
+.codice{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    display: flex;
+    gap: 5px;
+}
+.promo{
+     position: absolute;
+    bottom: 10px;
+    left: 10px;
+    display: flex;
+    gap: 5px;
+    margin-left: 85px;
+    background-color: red;
+}
+
+
+
